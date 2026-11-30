@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cmp-001",
+    "company": "GreenGrid Manufacturing",
+    "sector": "Industrials",
+    "financialScore": 0.81,
+    "sustainabilityScore": 0.74,
+    "readinessScore": 0.78,
+    "sdg12Tier": "Gold"
+  },
+  {
+    "id": "cmp-002",
+    "company": "Solaris Agro Foods",
+    "sector": "Consumer Goods",
+    "financialScore": 0.69,
+    "sustainabilityScore": 0.79,
+    "readinessScore": 0.74,
+    "sdg12Tier": "Gold"
+  },
+  {
+    "id": "cmp-003",
+    "company": "Northern Grid Logistics",
+    "sector": "Supply Chain",
+    "financialScore": 0.73,
+    "sustainabilityScore": 0.56,
+    "readinessScore": 0.65,
+    "sdg12Tier": "Silver"
+  }
+]

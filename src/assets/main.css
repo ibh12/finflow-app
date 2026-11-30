@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fff8e8;
+  --color-brand-100: #f7ebc9;
+  --color-brand-200: #eed79b;
+  --color-brand-300: #dfbd68;
+  --color-brand-400: #c99f43;
+  --color-brand-500: #b8872e;
+  --color-brand-600: #9c6f23;
+  --color-brand-700: #7d561d;
+  --color-brand-800: #62431c;
+  --color-brand-900: #4a341a;
+  --color-brand-950: #2b1d0d;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #07111f;
+  color: #f1f5f9;
+  font-family: 'Poppins', sans-serif;
+}
+
+.step-card {
+  position: relative;
+  display: flex;
+  min-height: 224px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: hidden;
+  border: 1px solid rgba(201, 159, 67, 0.5);
+  border-radius: 18px;
+  background: #17212d;
+  padding: 78px 18px 24px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.2);
+}
+
+.step-card::before {
+  content: '';
+  position: absolute;
+  top: 58px;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(201, 159, 67, 0.18);
+  border-radius: 50%;
+  transform: translateX(-50%);
+  background: rgba(201, 159, 67, 0.05);
+}
+
+.step-card::after {
+  content: '';
+  position: absolute;
+  bottom: 82px;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(201, 159, 67, 0.5);
+  border-radius: 12px 12px 50% 50%;
+  transform: translateX(-50%) rotate(180deg);
+  background: #17212d;
+}
+
+.step-icon {
+  position: absolute;
+  z-index: 2;
+  top: 24px;
+  left: 50%;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  transform: translateX(-50%);
+}
+
+.step-number {
+  position: absolute;
+  z-index: 2;
+  bottom: 86px;
+  left: 50%;
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  transform: translateX(-50%) translateY(50%);
+}
+
+.step-card h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e2e8f0;
+}
+
+.step-card p {
+  min-height: 48px;
+  margin: 8px 0 0;
+  font-size: 10px;
+  line-height: 1.45;
+  color: #94a3b8;
+}
+
+@media (min-width: 1024px) {
+  .step-card {
+    margin-left: -8px;
+    margin-right: -8px;
+  }
+
+  .step-card:first-child { margin-left: 0; }
+  .step-card:last-child { margin-right: 0; }
+}
